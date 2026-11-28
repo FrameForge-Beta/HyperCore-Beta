@@ -13,7 +13,7 @@ Unicode true
 ; CONFIGURAÇÕES DO PRODUTO
 ; =============================================================================
 !define APP_NAME "HyperCore"
-!define APP_VERSION "0.5.5"
+!define APP_VERSION "0.5.6"
 !define APP_PUBLISHER "HyperCore"
 !define APP_EXE "HyperCore.exe"
 !define LEGACY_NAME "FrameForge"
@@ -295,9 +295,9 @@ Section "Instalar ${APP_NAME}" SEC_MAIN
     WriteRegStr HKLM "${UNINST_KEY}" "InstallLocation" "$INSTDIR"
     WriteRegStr HKLM "${UNINST_KEY}" "UninstallString" '"$INSTDIR\Uninstall.exe"'
     WriteRegStr HKLM "${UNINST_KEY}" "QuietUninstallString" '"$INSTDIR\Uninstall.exe" /S'
-    WriteRegStr HKLM "${UNINST_KEY}" "HelpLink" "https://github.com/HyperCore"
-    WriteRegStr HKLM "${UNINST_KEY}" "URLInfoAbout" "https://github.com/HyperCore"
-    WriteRegStr HKLM "${UNINST_KEY}" "URLUpdateInfo" "https://github.com/HyperCore/releases"
+    WriteRegStr HKLM "${UNINST_KEY}" "HelpLink" "https://github.com/FrameForge-Beta/HyperCore-Beta"
+    WriteRegStr HKLM "${UNINST_KEY}" "URLInfoAbout" "https://github.com/FrameForge-Beta/HyperCore-Beta"
+    WriteRegStr HKLM "${UNINST_KEY}" "URLUpdateInfo" "https://github.com/FrameForge-Beta/HyperCore-Beta/releases"
     WriteRegDWORD HKLM "${UNINST_KEY}" "NoModify" 1
     WriteRegDWORD HKLM "${UNINST_KEY}" "NoRepair" 1
     WriteRegDWORD HKLM "${UNINST_KEY}" "SystemComponent" 0

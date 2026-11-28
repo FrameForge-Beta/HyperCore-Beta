@@ -3815,6 +3815,53 @@
                     </Grid>
                 </Border>
             </Grid>
+
+            <!-- Modal centralizado na tela: Nova versão do HyperCore disponível (FrameForge-Beta/HyperCore-Beta) -->
+            <Grid x:Name="SelfUpdateOverlay" Grid.ColumnSpan="10" Grid.RowSpan="10"
+                  Background="#CC060912" Visibility="Collapsed" Panel.ZIndex="997">
+                <Border Width="540" Margin="24" VerticalAlignment="Center" HorizontalAlignment="Center"
+                        Background="{DynamicResource Card}" BorderBrush="{DynamicResource Accent}" BorderThickness="1.5"
+                        CornerRadius="16" Padding="26,24">
+                    <Border.Effect>
+                        <DropShadowEffect Color="#2E9BFF" BlurRadius="28" ShadowDepth="0" Opacity="0.28"/>
+                    </Border.Effect>
+                    <StackPanel>
+                        <StackPanel Orientation="Horizontal" Margin="0,0,0,14">
+                            <Border Width="42" Height="42" CornerRadius="11" Background="{DynamicResource AccentSoft}"
+                                    BorderBrush="{DynamicResource Accent}" BorderThickness="1" Margin="0,0,14,0">
+                                <TextBlock Text="&#xE896;" FontFamily="{StaticResource Icons}" FontSize="20" Foreground="{DynamicResource Accent}"
+                                           HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                            </Border>
+                            <StackPanel VerticalAlignment="Center">
+                                <TextBlock Text="NOVA ATUALIZAÇÃO DO HYPERCORE" FontSize="11" FontWeight="Bold" Foreground="{DynamicResource Accent}"/>
+                                <TextBlock x:Name="SelfUpdateHeading" Text="HyperCore v0.5.7 disponível" FontSize="17" FontWeight="SemiBold" Margin="0,2,0,0"/>
+                            </StackPanel>
+                        </StackPanel>
+
+                        <Border Background="{DynamicResource Panel}" BorderBrush="{DynamicResource Line}" BorderThickness="1"
+                                CornerRadius="10" Padding="14,12" Margin="0,0,0,14" MaxHeight="200">
+                            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                                <TextBlock x:Name="SelfUpdateNotes" Foreground="{DynamicResource Muted}" FontSize="12.5" TextWrapping="Wrap" LineHeight="19"/>
+                            </ScrollViewer>
+                        </Border>
+
+                        <Border x:Name="SelfUpdateProgressTrack" CornerRadius="3" Height="5" Margin="0,0,0,8" Background="{DynamicResource Line}"
+                                ClipToBounds="True" Visibility="Collapsed">
+                            <Border Background="{StaticResource AccentGradient}" CornerRadius="3" RenderTransformOrigin="0,0.5">
+                                <Border.RenderTransform><ScaleTransform x:Name="SelfUpdateProgress" ScaleX="0"/></Border.RenderTransform>
+                            </Border>
+                        </Border>
+                        <TextBlock x:Name="SelfUpdateStatus" Foreground="{DynamicResource Muted}" FontSize="12" TextWrapping="Wrap" Margin="0,0,0,16" Visibility="Collapsed"/>
+
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                            <Button x:Name="BtnSelfUpdateLater" Style="{StaticResource OutlineButton}" Content="MAIS TARDE" Padding="16,9" FontSize="12" Margin="0,0,10,0"
+                                    Click="BtnSelfUpdateLater_Click"/>
+                            <Button x:Name="BtnSelfUpdateNow" Style="{StaticResource PrimaryButton}" Content="ATUALIZAR AGORA" Padding="20,9" FontSize="12"
+                                    Click="BtnSelfUpdateNow_Click"/>
+                        </StackPanel>
+                    </StackPanel>
+                </Border>
+            </Grid>
         </Grid>
     </Border>
 </Window>

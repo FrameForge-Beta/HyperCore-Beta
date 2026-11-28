@@ -48,6 +48,81 @@ public sealed class SettingsPage : UserControl
         _status.Margin = new Thickness(0, 12, 0, 0);
         general.Children.Add(_status);
         content.Children.Add(Ui.Card(general));
+
+        // Cartão de atualizações automáticas do próprio HyperCore (FrameForge-Beta/HyperCore-Beta)
+        var upd = new StackPanel();
+        upd.Children.Add(Ui.T("Atualizações do HyperCore", "H2"));
+        upd.Children.Add(Ui.T(
+            $"Versão atual: v{SelfUpdater.CurrentVersion.ToString(3)}  ·  Repositório oficial: {SelfUpdater.RepoOwner}/{SelfUpdater.RepoName}",
+            "MutedText", 12.5));
+
+        var updStatus = Ui.T("O HyperCore verifica automaticamente novas versões ao iniciar.", "MutedText", 12);
+        updStatus.Margin = new Thickness(0, 8, 0, 12);
+        upd.Children.Add(updStatus);
+
+        SelfUpdateInfo? foundUpdate = null;
+        var btnCheck = Ui.Btn("Verificar atualizações", async (_, _) => { });
+        var btnInstall = Ui.Btn("Atualizar agora", async (_, _) => { }, "BtnAccent");
+        btnInstall.Visibility = Visibility.Collapsed;
+
+        btnCheck.Click += async (_, _) =>
+        {
+            btnCheck.IsEnabled = false;
+            btnInstall.Visibility = Visibility.Collapsed;
+            updStatus.Text = "A verificar novas versões em HyperCore-Beta…";
+            try
+            {
+                var info = await SelfUpdater.CheckForUpdateAsync();
+                if (info == null)
+                {
+                    updStatus.Text = "Não foi possível consultar as atualizações agora. Verifica a ligação à internet.";
+                }
+                else if (info.HasUpdate)
+                {
+                    foundUpdate = info;
+                    updStatus.Text = $"Nova versão disponível: {info.TagName} (atual: v{info.CurrentVersion.ToString(3)}).";
+                    btnInstall.Visibility = Visibility.Visible;
+                }
+                else
+                {
+                    updStatus.Text = $"Já estás na versão mais recente (v{info.CurrentVersion.ToString(3)}).";
+                }
+            }
+            catch (Exception ex)
+            {
+                updStatus.Text = "Erro ao verificar atualizações: " + ex.Message;
+            }
+            finally
+            {
+                btnCheck.IsEnabled = true;
+            }
+        };
+
+        btnInstall.Click += async (_, _) =>
+        {
+            if (foundUpdate == null) return;
+            btnCheck.IsEnabled = false;
+            btnInstall.IsEnabled = false;
+            try
+            {
+                var prog = new Progress<(double Percent, string Status)>(p => updStatus.Text = p.Status);
+                await SelfUpdater.DownloadAndApplyAsync(foundUpdate, prog);
+                Application.Current.Shutdown();
+            }
+            catch (Exception ex)
+            {
+                updStatus.Text = "Falha ao atualizar: " + ex.Message;
+                btnCheck.IsEnabled = true;
+                btnInstall.IsEnabled = true;
+            }
+        };
+
+        var updRow = new StackPanel { Orientation = Orientation.Horizontal };
+        updRow.Children.Add(btnCheck);
+        updRow.Children.Add(btnInstall);
+        upd.Children.Add(updRow);
+        content.Children.Add(Ui.Card(upd));
+
         Content = new ScrollViewer { Content = content, VerticalScrollBarVisibility = ScrollBarVisibility.Auto };
     }
 
