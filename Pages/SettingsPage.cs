@@ -61,8 +61,8 @@ public sealed class SettingsPage : UserControl
         upd.Children.Add(updStatus);
 
         SelfUpdateInfo? foundUpdate = null;
-        var btnCheck = Ui.Btn("Verificar atualizações", async (_, _) => { });
-        var btnInstall = Ui.Btn("Atualizar agora", async (_, _) => { }, "BtnAccent");
+        var btnCheck = Ui.Btn("Verificar atualizações", (_, _) => { });
+        var btnInstall = Ui.Btn("Atualizar agora", (_, _) => { }, "BtnAccent");
         btnInstall.Visibility = Visibility.Collapsed;
 
         btnCheck.Click += async (_, _) =>
