@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HyperCore — Cada núcleo no máximo | Suite Gamer & Diagnóstico para Windows</title>
+    <meta name="description" content="O ecossistema definitivo para Windows que reúne todas as ferramentas que os gamers mais usam: telemetria ETW 100% Anti-Cheat Safe, Modo Jogo, Overclock, Rede, Periféricos e Central de Aplicações (Winget, Winstall e Revo Uninstaller)." />
+    <link rel="icon" href="assets/logo.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="#" class="brand">
+                <img src="assets/logo.png" alt="HyperCore Logo" />
+                <span>HYPER<span class="brand-core">CORE</span></span>
+            </a>
+            <nav class="nav-links">
+                <a href="#porque">Porquê o HyperCore?</a>
+                <a href="#simulador">Simulador Interativo</a>
+                <a href="#modulos">Partes da Interface</a>
+                <a href="#transferir">Transferir & Código</a>
+                <a href="#creditos">Equipa & Créditos</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="https://github.com/FrameForge-Beta/HyperCore-Beta" target="_blank" rel="noopener" class="btn btn-sm">GitHub</a>
+                <a href="https://github.com/FrameForge-Beta/HyperCore-Beta/releases/latest/download/HyperCore-Setup-0.5.7.exe" class="btn btn-primary btn-sm">⬇ Transferir v0.5.7</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-badge">⚡ HyperCore v0.5.7 · Windows 10 & 11 · .NET 8 WPF · 100% Gratuito & Open-Source</div>
+            <h1>Todas as ferramentas que os gamers mais usam. <span class="text-gradient">Numa única aplicação.</span></h1>
+            <p>
+                Telemetria de FPS e 1% Low sem injeção (100% Anti-Cheat Safe), Modo Jogo, Níveis de Desempenho, Overclock com Crash Guard,
+                Diagnóstico de Rede, Testes de Periféricos e Central Completa de Aplicações (Winget, Winstall +16.500 apps e Desinstalador estilo Revo).
+            </p>
+            <div class="hero-cta">
+                <a href="https://github.com/FrameForge-Beta/HyperCore-Beta/releases/latest/download/HyperCore-Setup-0.5.7.exe" class="btn btn-primary btn-lg">
+                    ⬇ Transferir Instalador (v0.5.7)
+                </a>
+                <a href="#simulador" class="btn btn-lg">
+                    🖥️ Experimentar Interface no Browser
+                </a>
+                <a href="https://github.com/FrameForge-Beta/HyperCore-Beta" target="_blank" rel="noopener" class="btn btn-lg">
+                    &lt;/&gt; Ver Código no GitHub
+                </a>
+            </div>
+            <div class="hero-meta">
+                <span>🛡️ 100% Compatível com Vanguard, EAC, BattlEye e VAC</span>
+                <span>🔄 Atualizações automáticas integradas</span>
+                <span>↩️ Central Desfazer com 1 clique</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PORQUÊ CRIÁMOS O HYPERCORE ================= -->
+    <section id="porque" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">A Nossa Missão</span>
+                <h2>Porquê criámos o HyperCore?</h2>
+                <p>
+                    Qualquer jogador de PC já passou por isto: precisar de instalar 10 programas diferentes — cada um a gastar RAM em segundo plano —
+                    só para ver temperaturas, medir FPS, otimizar o Windows, testar o rato/monitor ou instalar e desinstalar aplicações a fundo.
+                </p>
+            </div>
+
+            <div class="why-grid">
+                <div class="why-card">
+                    <h3>De 10+ programas espalhados para 1 ecossistema unificado</h3>
+                    <p>
+                        O <strong>HyperCore</strong> nasceu para reunir num único executável leve, rápido e em português todas as ferramentas
+                        essenciais de diagnóstico, desempenho e manutenção que os gamers e entusiastas usam todos os dias:
+                    </p>
+                    <div class="replaced-grid">
+                        <div class="replaced-item">
+                            <span class="replaced-old">MSI Afterburner + RTSS</span>
+                            <span class="replaced-new">→ Overlay ETW + Overclock Seguro</span>
+                        </div>
+                        <div class="replaced-item">
+                            <span class="replaced-old">HWiNFO / GPU-Z / CrystalDiskInfo</span>
+                            <span class="replaced-new">→ O Meu PC + Sensores + S.M.A.R.T.</span>
+                        </div>
+                        <div class="replaced-item">
+                            <span class="replaced-old">Revo Uninstaller + WinDirStat</span>
+                            <span class="replaced-new">→ Desinstalador com Resíduos + Mapa Disco</span>
+                        </div>
+                        <div class="replaced-item">
+                            <span class="replaced-old">Winstall.app + Winget CLI</span>
+                            <span class="replaced-new">→ Loja +16.500 Apps em Lote + Atualizador</span>
+                        </div>
+                        <div class="replaced-item">
+                            <span class="replaced-old">TestUFO + JScreenFix + MouseTester</span>
+                            <span class="replaced-new">→ Suite Completa de Periféricos & Ecrã</span>
+                        </div>
+                        <div class="replaced-item">
+                            <span class="replaced-old">DNS Jumper + Scripts de Tweaks</span>
+                            <span class="replaced-new">→ Rede Gamer + Níveis com Central Desfazer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="why-card">
+                    <h3>Os 4 Pilares do HyperCore</h3>
+                    <div class="pillar-list">
+                        <div class="pillar">
+                            <div class="pillar-icon">🛡️</div>
+                            <div>
+                                <h4>Zero Injeção · 100% Anti-Cheat Safe</h4>
+                                <p>Lê FPS e frametimes diretamente pelo kernel do Windows (ETW). Nunca injeta DLLs nem faz hooks no DirectX do jogo.</p>
+                            </div>
+                        </div>
+                        <div class="pillar">
+                            <div class="pillar-icon">↩️</div>
+                            <div>
+                                <h4>Transparência Total & Central Desfazer</h4>
+                                <p>Nada é alterado às escondidas. Cada ajuste guarda o valor original do teu Windows para poderes reverter com 1 clique.</p>
+                            </div>
+                        </div>
+                        <div class="pillar">
+                            <div class="pillar-icon">📦</div>
+                            <div>
+                                <h4>Pós-Formatação & Manutenção num Só Lugar</h4>
+                                <p>Atualiza programas instalados, instala pacotes inteiros do catálogo winstall (+16.500 apps) e limpa sobras de desinstalação estilo Revo.</p>
+                            </div>
+                        </div>
+                        <div class="pillar">
+                            <div class="pillar-icon">⚡</div>
+                            <div>
+                                <h4>Leitura Assíncrona sem Engasgos</h4>
+                                <p>Coleta de sensores fora da UI thread e pausa automática durante benchmarks e testes de ecrã para máxima fluidez.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SIMULADOR INTERATIVO ================= -->
+    <section id="simulador" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Experimenta Agora no Browser</span>
+                <h2>Simulador Interativo da Interface</h2>
+                <p>
+                    Navega livremente pelas abas laterais, subabas, pesquisa rápida (<strong>Ctrl+K</strong>), interruptores,
+                    catálogo de instalação em lote e assistente de limpeza de resíduos estilo Revo antes mesmo de instalar.
+                </p>
+            </div>
+
+            <div class="sim-wrapper" id="hypercore-sim">
+                <!-- Barra de título da janela -->
+                <div class="sim-titlebar">
+                    <div class="sim-titlebar-left">
+                        <span>⚡ HyperCore v0.5.7 — Simulador Interativo</span>
+                    </div>
+                    <div class="sim-win-btns">
+                        <span>—</span>
+                        <span>▢</span>
+                        <span>✕</span>
+                    </div>
+                </div>
+
+                <div class="sim-body">
+                    <!-- Menu Lateral -->
+                    <aside class="sim-sidebar">
+                        <div class="sim-brand-box">
+                            <img src="assets/logo.png" alt="Logo" />
+                            <div>
+                                <div class="sim-brand-title">HYPER<span class="brand-core">CORE</span></div>
+                                <div class="sim-brand-sub">Cada núcleo no máximo.</div>
+                            </div>
+                        </div>
+
+                        <div class="sim-search-btn" onclick="openSimSearch()">
+                            <span>🔍 Pesquisar</span>
+                            <span class="sim-kbd">Ctrl K</span>
+                        </div>
+
+                        <div class="sim-nav-scroll" id="sim-nav-list">
+                            <!-- Gerado dinamicamente por app.js -->
+                        </div>
+
+                        <div class="sim-sidebar-footer">
+                            <div id="sim-nav-footer"></div>
+                            <div class="sim-telemetry-box">
+                                <div class="sim-tel-row"><span>CPU <strong id="sim-live-cpu">54,2 °C</strong></span><span>USO <strong id="sim-live-load">16%</strong></span></div>
+                                <div class="sim-tel-row"><span>GPU <strong id="sim-live-gpu">49,0 °C</strong></span><span>VRAM <strong>3,4 GB</strong></span></div>
+                            </div>
+                            <div class="sim-version">HyperCore v0.5.7</div>
+                        </div>
+                    </aside>
+
+                    <!-- Área Principal da Página -->
+                    <main class="sim-main">
+                        <div class="sim-header">
+                            <div class="sim-header-top">
+                                <div>
+                                    <div class="sim-page-title" id="sim-title">Início</div>
+                                    <div class="sim-page-desc" id="sim-desc">A nota do teu PC, o que melhorar e o estado ao vivo.</div>
+                                </div>
+                                <div id="sim-header-badge"></div>
+                            </div>
+                            <div class="sim-subtabs" id="sim-subtabs"></div>
+                        </div>
+
+                        <div class="sim-content" id="sim-viewport">
+                            <!-- Conteúdo interativo renderizado por app.js -->
+                        </div>
+                    </main>
+                </div>
+
+                <!-- Modal Ctrl+K Pesquisa Rápida -->
+                <div class="sim-modal-overlay" id="sim-search-modal" onclick="if(event.target===this)closeSimSearch()">
+                    <div class="sim-modal-card">
+                        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+                            <span class="ff-label" style="margin:0;color:var(--accent);">PESQUISA RÁPIDA DO HYPERCORE (CTRL+K)</span>
+                            <button class="btn btn-sm" onclick="closeSimSearch()">ESC</button>
+                        </div>
+                        <input type="text" id="sim-search-input" class="ff-input" placeholder="Procura qualquer função (ex.: winget, winstall, revo, overclock, dns, hz, pixeis)…" oninput="renderSimSearchResults(this.value)" />
+                        <div id="sim-search-results" style="margin-top:12px;max-height:280px;overflow-y:auto;"></div>
+                    </div>
+                </div>
+
+                <!-- Modal Centralizado: Limpeza de Resíduos (Estilo Revo Uninstaller) -->
+                <div class="sim-modal-overlay" id="sim-revo-modal">
+                    <div class="sim-modal-card">
+                        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+                            <div>
+                                <div class="ff-label" style="margin:0;color:var(--accent);" id="sim-revo-tag">LIMPEZA DE RESÍDUOS (ESTILO REVO)</div>
+                                <div style="font-size:1.1rem;font-weight:700;" id="sim-revo-app">Aplicativo</div>
+                                <div style="font-size:0.78rem;color:var(--muted);" id="sim-revo-sub">Foram encontrados resíduos deixados no disco e no Registro.</div>
+                            </div>
+                            <div style="display:flex;gap:6px;">
+                                <button class="btn btn-sm" onclick="toggleAllRevoItems(true)">MARCAR TODOS</button>
+                                <button class="btn btn-sm" onclick="toggleAllRevoItems(false)">DESMARCAR</button>
+                            </div>
+                        </div>
+                        <div id="sim-revo-list" style="background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 12px;max-height:250px;overflow-y:auto;margin-bottom:14px;"></div>
+                        <div style="display:flex;justify-content:space-between;align-items:center;">
+                            <span style="font-size:0.75rem;color:var(--faint);">Travas ativas: pastas do Windows e diretórios críticos são protegidos.</span>
+                            <div style="display:flex;gap:8px;">
+                                <button class="btn btn-sm" onclick="closeRevoModal()">FECHAR</button>
+                                <button class="btn btn-primary btn-sm" onclick="cleanRevoItems()">LIMPAR RESÍDUOS SELECIONADOS</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Modal Centralizado: Aviso Vermelho de Aplicativo Perigoso do Sistema -->
+                <div class="sim-modal-overlay" id="sim-danger-modal">
+                    <div class="sim-modal-card danger">
+                        <div style="display:flex;gap:12px;align-items:center;margin-bottom:12px;">
+                            <div class="ff-avatar bad" style="width:42px;height:42px;font-size:1.1rem;">⚠</div>
+                            <div>
+                                <div style="font-size:0.7rem;font-weight:800;color:var(--bad);">ATENÇÃO: APLICATIVO PERIGOSO DE DESINSTALAR</div>
+                                <div style="font-size:1.1rem;font-weight:700;" id="sim-danger-app">Componente Crítico</div>
+                            </div>
+                        </div>
+                        <div style="background:#261318;border:1px solid rgba(248,113,113,0.4);border-radius:10px;padding:12px;color:#FCA5A5;font-size:0.84rem;margin-bottom:12px;" id="sim-danger-reason"></div>
+                        <p style="font-size:0.82rem;color:var(--muted);margin-bottom:18px;">
+                            Desinstalar este componente pode fazer jogos, programas ou funções do próprio Windows pararem de funcionar. Só continue se tiver certeza absoluta.
+                        </p>
+                        <div style="display:flex;justify-content:flex-end;gap:10px;">
+                            <button class="btn btn-primary btn-sm" onclick="closeDangerModal()">CANCELAR (RECOMENDADO)</button>
+                            <button class="btn btn-danger btn-sm" onclick="confirmDangerUninstall()">DESINSTALAR MESMO ASSIM</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= GUIA DE CADA PARTE DA INTERFACE ================= -->
+    <section id="modulos" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Conhece Cada Secção</span>
+                <h2>Resumo de Todas as Partes da Interface</h2>
+                <p>Clica em qualquer módulo abaixo para abri-lo imediatamente no simulador interativo acima.</p>
+            </div>
+
+            <div class="modules-grid">
+                <div class="module-card">
+                    <div>
+                        <div class="module-top">
+                            <div class="module-icon">🏠</div>
+                            <h3>1. Início & Nota HyperCore</h3>
+                        </div>
+                        <p>Painel principal com a pontuação geral do teu PC (0–100), pontos exatos a melhorar, leitura ao vivo de CPU/GPU/RAM e atalhos rápidos.</p>
+                    </div>
+                    <span class="module-try-btn" onclick="jumpToSimSection('home')">Ver no simulador →</span>
+                </div>
+
+                <div class="module-card">
+                    <div>
+                        <div class="module-top">
+                            <div class="module-icon">🎮</div>
+                            <h3>2. Jogos & Sessões Reais</h3>
+                        </div>
+                        <p>Deteta a tua biblioteca (Steam, Epic, Riot, GOG, EA, Ubisoft) e grava sessões reais com FPS médio, 1% Low, 0.1% Low, quebras/min e diagnóstico.</p>
+                    </div>
+                    <span class="module-try-btn" onclick="jumpToSimSection('games')">Ver no simulador →</span>
+                </div>
+
+                <div class="module-card">
+                    <div>
+                        <div class="module-top">
+                            <div class="module-icon">🖥️</div>
+                            <h3>3. Overlay Anti-Cheat Safe</h3>
+                        </div>
+                        <p>Mostra FPS, 1% Low, temperaturas e o gargalo atual por cima do jogo usando janela transparente externa + ETW (zero injeção de DLLs).</p>
+                    </div>
+                    <span class="module-try-btn" onclick="jumpToSimSection('overlay')">Ver no simulador →</span>
+                </div>
+
+                <div class="module-card">
+                    <div>
+                        <div class="module-top">
+                            <div class="module-icon">🌐</div>
+                            <h3>4. Rede para Jogos & DNS</h3>
+                        </div>
+                        <p>Mede ping, jitter, perda de pacotes, testa Bufferbloat sob carga e faz benchmark direto dos servidores DNS mais rápidos para a tua ligação.</p>
+                    </div>
+                    <span class="module-try-btn" onclick="jumpToSimSection('net')">Ver no simulador →</span>
+                </div>
+
+                <div class="module-card">
+                    <div>
+                        <div class="module-top">
+                            <div class="module-icon">⚡</div>
+                            <h3>5. Modo Jogo & Níveis</h3>
+                        </div>
+                        <p>Aplica otimizações seguras do Windows (Seguro, Equilibrado, Competitivo), suspende apps pesadas em fundo, configura Hz/HAGS/VRR e limpa cache de shaders.</p>
+                    </div>
+                    <span class="module-try-btn" onclick="jumpToSimSection('levels')">Ver no simulador →</span>
+                </div>
+
+                <div class="module-card">
+                    <div>
+                        <div class="module-top">
+                            <div class="module-icon">🚀</div>
+                            <h3>6. Scan, Overclock & Ventoinhas</h3>
+                        </div>
+                        <p>Afinação guiada da gráfica (Core/Memory/Power Limit) com proteção Crash Guard que repõe Stock se o driver falhar, além de curvas de ventoinhas.</p>
+                    </div>
+                    <span class="module-try-btn" onclick="jumpToSimSection('oc')">Ver no simulador →</span>
+                </div>
+
+                <div class="module-card">
+                    <div>
+                        <div class="module-top">
+                            <div class="module-icon">🧹</div>
+                            <h3>7. Limpeza, Arranque & Mapa Disco</h3>
+                        </div>
+                        <p>Gere programas que abrem com o Windows, limpa ficheiros temporários antigos e visualiza o que ocupa o teu SSD/HDD num Treemap interativo.</p>
+                    </div>
+                    <span class="module-try-btn" onclick="jumpToSimSection('clean')">Ver no simulador →</span>
+                </div>
+
+                <div class="module-card">
+                    <div>
+                        <div class="module-top">
+                            <div class="module-icon">💻</div>
+                            <h3>8. O Meu PC, Sensores & Discos</h3>
+                        </div>
+                        <p>Especificações completas do hardware, sensores assíncronos em tempo real, detalhes de GPU estilo GPU-Z, saúde S.M.A.R.T. de discos e planos de energia.</p>
+                    </div>
+                    <span class="module-try-btn" onclick="jumpToSimSection('mypc')">Ver no simulador →</span>
+                </div>
+
+                <div class="module-card">
+                    <div>
+                        <div class="module-top">
+                            <div class="module-icon">🎯</div>
+                            <h3>9. Testes & Periféricos (6-em-1)</h3>
+                        </div>
+                        <p>Benchmark e Stress Test térmico + testes completos de Rato (Hz/duplo clique), Teclado (ghosting), Ecrã (Hz real, rasto e JScreenFix), Comando, Fones e Câmara.</p>
+                    </div>
+                    <span class="module-try-btn" onclick="jumpToSimSection('tests')">Ver no simulador →</span>
+                </div>
+
+                <div class="module-card">
+                    <div>
+                        <div class="module-top">
+                            <div class="module-icon">🔌</div>
+                            <h3>10. Drivers, RGB & Ferramentas Maker</h3>
+                        </div>
+                        <p>Verifica drivers NVIDIA, faz backup de drivers antes de formatar, sincroniza luzes RGB (iCUE/OpenRGB/Razer) e limpa portas COM + drivers Arduino/CH340 offline.</p>
+                    </div>
+                    <span class="module-try-btn" onclick="jumpToSimSection('drivers')">Ver no simulador →</span>
+                </div>
+
+                <div class="module-card">
+                    <div>
+                        <div class="module-top">
+                            <div class="module-icon">📦</div>
+                            <h3>11. Central de Aplicações (3 Subabas)</h3>
+                        </div>
+                        <p><strong>Atualizar</strong> via winget (com opção <em>Nunca atualizar</em>), <strong>Instalar em lote</strong> (+16.500 apps e pacotes via API winstall) e <strong>Desinstalar estilo Revo</strong> com limpeza de resíduos e alertas vermelhos.</p>
+                    </div>
+                    <span class="module-try-btn" onclick="jumpToSimSection('apps')">Ver no simulador →</span>
+                </div>
+
+                <div class="module-card">
+                    <div>
+                        <div class="module-top">
+                            <div class="module-icon">↩️</div>
+                            <h3>12. Central Desfazer, Ajuda & Auto-Update</h3>
+                        </div>
+                        <p>Reverte qualquer alteração feita pelo HyperCore com 1 clique, consulta o Glossário e Dicas de FPS sem mitos, e recebe atualizações automáticas via GitHub.</p>
+                    </div>
+                    <span class="module-try-btn" onclick="jumpToSimSection('undo')">Ver no simulador →</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= TRANSFERIR & CÓDIGO-FONTE ================= -->
+    <section id="transferir" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Transferir & Código Aberto</span>
+                <h2>Instala o HyperCore v0.5.7 no teu PC</h2>
+                <p>Escolhe o instalador assistido, o executável portátil autónomo ou compila diretamente a partir do código-fonte.</p>
+            </div>
+
+            <div class="dl-grid">
+                <div class="dl-card featured">
+                    <div>
+                        <span class="ff-badge">RECOMENDADO · INSTALADOR NSIS</span>
+                        <h3>Instalador & Atualizador Oficial</h3>
+                        <p>
+                            Instala ou atualiza automaticamente uma versão anterior, cria atalhos opcionais e inclui o sistema de
+                            atualizações automáticas ligado ao repositório oficial.
+                        </p>
+                        <div class="code-block">HyperCore-Setup-0.5.7.exe (11,8 MB)</div>
+                    </div>
+                    <a href="https://github.com/FrameForge-Beta/HyperCore-Beta/releases/latest/download/HyperCore-Setup-0.5.7.exe" class="btn btn-primary" style="width:100%;">
+                        ⬇ Transferir HyperCore-Setup-0.5.7.exe
+                    </a>
+                </div>
+
+                <div class="dl-card">
+                    <div>
+                        <span class="ff-badge good">EXECUTÁVEL AUTÓNOMO · SINGLE-FILE</span>
+                        <h3>HyperCore Portátil (.exe único)</h3>
+                        <p>
+                            Executável <em>self-contained</em> que já inclui todo o runtime .NET 8 embutido, acompanhado do ficheiro de verificação de integridade SHA-256.
+                        </p>
+                        <div class="code-block">HyperCore.exe (83,5 MB) + SHA-256</div>
+                    </div>
+                    <div style="display:flex;gap:8px;">
+                        <a href="https://github.com/FrameForge-Beta/HyperCore-Beta/releases/latest/download/HyperCore.exe" class="btn" style="flex:1;">
+                            ⬇ HyperCore.exe
+                        </a>
+                        <a href="https://github.com/FrameForge-Beta/HyperCore-Beta/releases/latest/download/HyperCore.exe.sha256" class="btn btn-sm">
+                            SHA-256
+                        </a>
+                    </div>
+                </div>
+
+                <div class="dl-card">
+                    <div>
+                        <span class="ff-badge">CÓDIGO-FONTE · C# 12 / .NET 8 WPF</span>
+                        <h3>Compilar a partir do GitHub</h3>
+                        <p>
+                            Todo o código está organizado por domínio (<code>Apps/</code>, <code>Windows/</code>, <code>Pages/</code>, <code>Hardware/</code>, <code>Peripherals/</code>, etc.) sob licença MIT.
+                        </p>
+                        <div class="code-block">git clone https://github.com/FrameForge-Beta/HyperCore-Beta.git
+dotnet run -c Release</div>
+                    </div>
+                    <a href="https://github.com/FrameForge-Beta/HyperCore-Beta" target="_blank" rel="noopener" class="btn" style="width:100%;">
+                        &lt;/&gt; Abrir Repositório no GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CRÉDITOS & EQUIPA ================= -->
+    <section id="creditos" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Quem Faz o HyperCore</span>
+                <h2>Créditos, Colaboradores & Organização</h2>
+                <p>Desenvolvido com dedicação pela equipa e colaboradores da organização <strong>FrameForge-Beta / HyperCore</strong>.</p>
+            </div>
+
+            <div class="team-grid">
+                <div class="team-card">
+                    <img src="assets/logo.png" alt="HyperCore Org" class="team-avatar" />
+                    <h4>FrameForge-Beta</h4>
+                    <div class="team-role">Organização Oficial</div>
+                    <p class="team-desc">Organização no GitHub responsável pelo desenvolvimento, releases oficiais e manutenção do ecossistema HyperCore.</p>
+                    <a href="https://github.com/FrameForge-Beta" target="_blank" rel="noopener" class="btn btn-sm">Ver Organização</a>
+                </div>
+
+                <div class="team-card">
+                    <img src="https://avatars.githubusercontent.com/u/122132738?v=4" alt="TheKillerMRM" class="team-avatar" />
+                    <h4>TheKillerMRM</h4>
+                    <div class="team-role">Criador & Lead Developer</div>
+                    <p class="team-desc">Arquitetura principal do HyperCore, Central de Aplicações (Winget, Winstall API & Revo Uninstaller), UI/UX e empacotamento.</p>
+                    <a href="https://github.com/TheKillerMRM" target="_blank" rel="noopener" class="btn btn-sm">Perfil no GitHub</a>
+                </div>
+
+                <div class="team-card">
+                    <img src="https://avatars.githubusercontent.com/u/214394778?v=4" alt="MychTgvs" class="team-avatar" />
+                    <h4>MychTgvs</h4>
+                    <div class="team-role">Core Co-Developer</div>
+                    <p class="team-desc">Desenvolvimento de módulos de diagnóstico, páginas modernas, testes de periféricos, afinação gamer e sistema de releases.</p>
+                    <a href="https://github.com/MychTgvs" target="_blank" rel="noopener" class="btn btn-sm">Perfil no GitHub</a>
+                </div>
+
+                <div class="team-card">
+                    <img src="https://github.com/Arrumateeeee.png" alt="Arrumateeeee" class="team-avatar" onerror="this.src='assets/logo.png'" />
+                    <h4>Arrumateeeee</h4>
+                    <div class="team-role">Colaborador</div>
+                    <p class="team-desc">Contribuições no desenvolvimento, testes em hardware real, relatórios de sessão e evolução da base do projeto.</p>
+                    <a href="https://github.com/Arrumateeeee" target="_blank" rel="noopener" class="btn btn-sm">Perfil no GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div style="display:flex;align-items:center;gap:10px;">
+                <img src="assets/logo.png" alt="Logo" style="width:26px;height:26px;" />
+                <span><strong>HyperCore v0.5.7</strong> · Licenciado sob MIT · Organização <a href="https://github.com/FrameForge-Beta/HyperCore-Beta" target="_blank" rel="noopener" style="color:var(--accent2);">FrameForge-Beta</a></span>
+            </div>
+            <div style="display:flex;gap:18px;">
+                <a href="https://github.com/FrameForge-Beta/HyperCore-Beta" target="_blank" rel="noopener">Repositório</a>
+                <a href="https://github.com/FrameForge-Beta/HyperCore-Beta/releases" target="_blank" rel="noopener">Releases</a>
+                <a href="https://github.com/FrameForge-Beta/HyperCore-Beta/issues" target="_blank" rel="noopener">Reportar Bug</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

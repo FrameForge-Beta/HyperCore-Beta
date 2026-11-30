@@ -21,7 +21,7 @@
     <Optimize>true</Optimize>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <NoWarn>$(NoWarn);CS8602;CS8604;CS8618;CS0168;CS0219</NoWarn>
-    <DefaultItemExcludes>$(DefaultItemExcludes);publicar\**;artifacts\**;installer\**</DefaultItemExcludes>
+    <DefaultItemExcludes>$(DefaultItemExcludes);publicar\**;artifacts\**;installer\**;docs\**</DefaultItemExcludes>
   </PropertyGroup>
 
   <ItemGroup>
