@@ -1,24 +1,25 @@
 :root {
+    color-scheme: dark;
     --bg: #0A0E18;
     --panel: #0D1320;
     --card: #131A29;
     --hover: #1A2336;
     --line: #212C42;
     --line-strong: #2F3D5C;
-    --fg: #EDF1F7;
-    --muted: #8E99AE;
-    --faint: #5F6B82;
-    --accent: #2E9BFF;
-    --accent2: #22D3EE;
-    --accent-soft: #14243D;
+    --fg: #F8FAFC;
+    --muted: #B8C4D9;
+    --faint: #8E9BB3;
+    --accent: #38A8FF;
+    --accent2: #38E8FF;
+    --accent-soft: #152844;
     --good: #34D399;
     --good-soft: #14332A;
     --warn: #FBBF24;
     --warn-soft: #332914;
     --bad: #F87171;
     --bad-soft: #33181C;
-    --grad: linear-gradient(135deg, #2E8BFF 0%, #22D3EE 100%);
-    --grad-hover: linear-gradient(135deg, #4FA8FF 0%, #67E8F9 100%);
+    --grad: linear-gradient(135deg, #2E9BFF 0%, #38E8FF 100%);
+    --grad-hover: linear-gradient(135deg, #56B4FF 0%, #74F0FF 100%);
     --font-ui: 'Inter', 'Segoe UI Variable Text', 'Segoe UI', system-ui, -apple-system, sans-serif;
     --font-mono: 'JetBrains Mono', 'Cascadia Mono', 'Consolas', monospace;
 }
@@ -44,6 +45,15 @@ body {
     color: var(--fg);
     line-height: 1.6;
     overflow-x: hidden;
+}
+
+h1, h2, h3, h4, strong {
+    color: #FFFFFF;
+}
+
+button, input {
+    font-family: inherit;
+    color: var(--fg);
 }
 
 a {
@@ -81,6 +91,7 @@ a {
     font-weight: 800;
     font-size: 1.25rem;
     letter-spacing: 0.4px;
+    color: #FFFFFF;
 }
 
 .brand img {
@@ -90,9 +101,8 @@ a {
 }
 
 .brand-core {
-    background: var(--grad);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+    color: #38E8FF;
+    text-shadow: 0 0 16px rgba(56, 232, 255, 0.45);
 }
 
 .nav-links {
@@ -208,9 +218,8 @@ a {
 }
 
 .text-gradient {
-    background: var(--grad);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+    color: #4CC2FF;
+    text-shadow: 0 0 24px rgba(56, 168, 255, 0.38);
 }
 
 .hero p {
@@ -319,15 +328,15 @@ a {
 }
 
 .replaced-old {
-    font-size: 0.75rem;
-    color: var(--faint);
+    font-size: 0.78rem;
+    color: #94A3B8;
     text-decoration: line-through;
 }
 
 .replaced-new {
-    font-size: 0.86rem;
-    font-weight: 600;
-    color: var(--accent2);
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #56D8FF;
 }
 
 .pillar-list {
