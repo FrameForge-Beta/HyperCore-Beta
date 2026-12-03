@@ -13,7 +13,7 @@ Unicode true
 ; CONFIGURAÇÕES DO PRODUTO
 ; =============================================================================
 !define APP_NAME "HyperCore"
-!define APP_VERSION "0.5.7"
+!define APP_VERSION "0.5.8"
 !define APP_PUBLISHER "HyperCore"
 !define APP_EXE "HyperCore.exe"
 !define LEGACY_NAME "FrameForge"
